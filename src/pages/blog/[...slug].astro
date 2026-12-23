@@ -17,11 +17,9 @@ const { Content } = await render(post);
 <Base title={`${post.data.title} · 认知笔记`} description={post.data.description}>
   <article class="prose">
     <header class="entry">
-      <p class="meta">
-        <time datetime={isoDate(post.data.pubDate)}>{formatDate(post.data.pubDate)}</time>
-      </p>
       <h1>{post.data.title}</h1>
       <p class="dek">{post.data.description}</p>
+      <time datetime={isoDate(post.data.pubDate)}>{formatDate(post.data.pubDate)}</time>
     </header>
     <Content />
   </article>

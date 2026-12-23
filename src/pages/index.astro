@@ -1,7 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import Base from "../layouts/Base.astro";
-import { formatDate, isoDate, siteBase } from "../lib/site";
+import { siteBase } from "../lib/site";
 
 const posts = (await getCollection("blog")).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
@@ -9,16 +9,13 @@ const posts = (await getCollection("blog")).sort(
 const base = siteBase();
 ---
 <Base title="认知笔记" description="AJ 的认知拓展笔记" home>
+  <h1>认知笔记</h1>
   <p class="standfirst">还没掌握、但搭一下手就能懂的东西。</p>
   <ol class="index">
     {
       posts.map((post) => (
         <li>
-          <a href={`${base}blog/${post.id}/`}>
-            <time datetime={isoDate(post.data.pubDate)}>{formatDate(post.data.pubDate)}</time>
-            <span class="index-title">{post.data.title}</span>
-            <span class="index-desc">{post.data.description}</span>
-          </a>
+          <a href={`${base}blog/${post.id}/`}>{post.data.title}</a>
         </li>
       ))
     }

@@ -12,31 +12,18 @@ const base = siteBase();
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <meta name="theme-color" content="#f6f1e7" />
+    <meta name="theme-color" content="#ffffff" />
     <link rel="icon" href={`${base}favicon.svg`} />
   </head>
   <body>
     <a class="skip" href="#content">跳到正文</a>
-    <header class="site-header">
-      <div class="column">
-        {
-          home ? (
-            <h1 class="wordmark">
-              <a href={base}>认知笔记</a>
-            </h1>
-          ) : (
-            <a class="wordmark" href={base}>
-              认知笔记
-            </a>
-          )
-        }
-      </div>
-    </header>
-    <main id="content" class="column" tabindex="-1">
+    {!home && (
+      <nav aria-label="站点导航">
+        <a href={base} rel="home"><span aria-hidden="true">←</span> 认知笔记</a>
+      </nav>
+    )}
+    <main id="content" tabindex="-1">
       <slot />
     </main>
-    <footer class="site-footer">
-      <div class="column">写给 AJ · 每天往前一步，不堆概念</div>
-    </footer>
   </body>
 </html>
