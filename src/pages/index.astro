@@ -1,21 +1,26 @@
 ---
 import { getCollection } from "astro:content";
 import Base from "../layouts/Base.astro";
+import { formatDate, isoDate, siteBase } from "../lib/site";
 
 const posts = (await getCollection("blog")).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
 );
-const base = import.meta.env.BASE_URL;
+const base = siteBase();
 ---
-<Base title="认知笔记" description="AJ 的认知拓展笔记">
-  <h1>认知笔记</h1>
-  <p class="meta">还没掌握、但搭一下手就能懂的东西。</p>
-  <ul>
-    {posts.map((post) => (
-      <li>
-        <a href={`${base}blog/${post.id}/`}>{post.data.title}</a>
-        <div class="meta">{post.data.pubDate.toISOString().slice(0, 10)} · {post.data.description}</div>
-      </li>
-    ))}
-  </ul>
+<Base title="认知笔记" description="AJ 的认知拓展笔记" home>
+  <p class="standfirst">还没掌握、但搭一下手就能懂的东西。</p>
+  <ol class="index">
+    {
+      posts.map((post) => (
+        <li>
+          <a href={`${base}blog/${post.id}/`}>
+            <time datetime={isoDate(post.data.pubDate)}>{formatDate(post.data.pubDate)}</time>
+            <span class="index-title">{post.data.title}</span>
+            <span class="index-desc">{post.data.description}</span>
+          </a>
+        </li>
+      ))
+    }
+  </ol>
 </Base>

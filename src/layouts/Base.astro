@@ -1,6 +1,9 @@
 ---
-const { title, description } = Astro.props;
-const base = import.meta.env.BASE_URL;
+import "../styles/global.css";
+import { siteBase } from "../lib/site";
+
+const { title, description, home = false } = Astro.props;
+const base = siteBase();
 ---
 <!doctype html>
 <html lang="zh-CN">
@@ -9,48 +12,31 @@ const base = import.meta.env.BASE_URL;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    <meta name="theme-color" content="#f6f1e7" />
     <link rel="icon" href={`${base}favicon.svg`} />
-    <style>
-      :root {
-        color-scheme: light;
-        --bg: #f6f1e7;
-        --ink: #2c2416;
-        --muted: #6d6256;
-        --line: #e2d8c8;
-        --card: #fffaf3;
-        --accent: #1f6f6a;
-      }
-      * { box-sizing: border-box; }
-      body {
-        margin: 0;
-        background: var(--bg);
-        color: var(--ink);
-        font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Songti SC", "Noto Serif CJK SC", serif;
-        line-height: 1.75;
-      }
-      a { color: var(--accent); }
-      header, main, footer { width: min(720px, calc(100% - 32px)); margin: 0 auto; }
-      header { padding: 28px 0 8px; }
-      header a { text-decoration: none; color: var(--ink); font-family: "Avenir Next", "PingFang SC", sans-serif; letter-spacing: 0.04em; }
-      main { padding-bottom: 64px; }
-      footer { padding: 8px 0 40px; color: var(--muted); font-size: 0.9rem; font-family: "Avenir Next", "PingFang SC", sans-serif; }
-      .prose h1 { font-size: 2rem; line-height: 1.25; margin: 0.2em 0 0.4em; }
-      .prose h2 { font-size: 1.35rem; margin-top: 1.6em; }
-      .prose img, .prose svg { max-width: 100%; height: auto; border-radius: 12px; }
-      .prose figure { margin: 1.4em 0; }
-      .meta { color: var(--muted); font-family: "Avenir Next", "PingFang SC", sans-serif; font-size: 0.92rem; }
-      .quiz { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 4px 20px 12px; }
-      .quiz ol { padding-left: 1.2em; }
-      .sources { font-size: 0.95rem; }
-    </style>
   </head>
   <body>
-    <header>
-      <a href={base}>认知笔记</a>
+    <a class="skip" href="#content">跳到正文</a>
+    <header class="site-header">
+      <div class="column">
+        {
+          home ? (
+            <h1 class="wordmark">
+              <a href={base}>认知笔记</a>
+            </h1>
+          ) : (
+            <a class="wordmark" href={base}>
+              认知笔记
+            </a>
+          )
+        }
+      </div>
     </header>
-    <main>
+    <main id="content" class="column" tabindex="-1">
       <slot />
     </main>
-    <footer>写给 AJ · 每天往前一步，不堆概念</footer>
+    <footer class="site-footer">
+      <div class="column">写给 AJ · 每天往前一步，不堆概念</div>
+    </footer>
   </body>
 </html>

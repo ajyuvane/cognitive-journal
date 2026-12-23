@@ -1,0 +1,450 @@
+/* 认知笔记：灯下阅读。衬线正文，无衬线只做页眉、日期和题号。 */
+
+:root {
+  color-scheme: light;
+  --paper: #f6f1e7;
+  --ink: #241e17;
+  --ink-soft: #3c342b;
+  --muted: #6d6256;
+  --rule: #ddd2c0;
+  --cinnabar: #9a4630;
+  --pine: #1c5c58;
+  --code-bg: #efe6d6;
+  --serif: "Iowan Old Style", Palatino, "Palatino Linotype", "Book Antiqua", Georgia,
+    "Songti SC", "Source Han Serif SC", "Noto Serif CJK SC", "Noto Serif SC",
+    SimSun, "PMingLiU", serif;
+  --sans: "Avenir Next", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC",
+    "Noto Sans SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+  --mono: ui-monospace, "SFMono-Regular", "IBM Plex Mono", "Sarasa Mono SC",
+    "Noto Sans Mono CJK SC", monospace;
+  --measure: 36rem;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  hanging-punctuation: first allow-end;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.125rem;
+  line-height: 1.9;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #ead7c4;
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--cinnabar);
+  outline-offset: 3px;
+}
+
+.skip {
+  position: absolute;
+  left: 1rem;
+  top: -3.2rem;
+  z-index: 2;
+  padding: 0.35rem 0.7rem;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+.skip:focus { top: 0.7rem; }
+
+.column {
+  width: min(var(--measure), calc(100% - 2.75rem));
+  margin-inline: auto;
+}
+
+.site-header .column {
+  padding: 1.55rem 0 0.8rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.wordmark {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  font-weight: 550;
+  letter-spacing: 0.16em;
+  line-height: 1.2;
+  text-decoration: none;
+}
+
+a.wordmark,
+.wordmark a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.wordmark::before {
+  content: "";
+  display: inline-block;
+  width: 0.42rem;
+  height: 0.42rem;
+  margin-right: 0.55rem;
+  background: var(--cinnabar);
+  vertical-align: 0.06em;
+}
+
+main.column {
+  padding-top: 1.7rem;
+  padding-bottom: 3.25rem;
+}
+
+main:focus { outline: none; }
+
+.site-footer .column {
+  padding: 1.05rem 0 2.75rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  line-height: 1.6;
+}
+
+.standfirst {
+  margin: 0.15rem 0 0;
+  max-width: 28em;
+  color: var(--ink-soft);
+  font-size: 1.05rem;
+  line-height: 1.75;
+  text-wrap: pretty;
+}
+
+.index {
+  list-style: none;
+  margin: 1.85rem 0 0;
+  padding: 0;
+  border-top: 1px solid var(--rule);
+}
+
+.index li { margin: 0; }
+
+.index a {
+  display: block;
+  padding: 1.15rem 0 1.2rem;
+  border-bottom: 1px solid var(--rule);
+  color: inherit;
+  text-decoration: none;
+}
+
+.index time {
+  display: block;
+  margin-bottom: 0.28rem;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  line-height: 1.4;
+}
+
+.index-title {
+  display: block;
+  color: var(--ink);
+  font-size: 1.18rem;
+  font-weight: 600;
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+
+.index a:hover .index-title,
+.index a:focus-visible .index-title {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--cinnabar);
+  text-underline-offset: 0.18em;
+}
+
+.index-desc {
+  display: block;
+  margin-top: 0.28rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+
+.entry { margin: 0 0 1.7rem; }
+
+.meta {
+  margin: 0 0 0.45rem;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+}
+
+.prose h1 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 1.72rem;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: 0.01em;
+  text-wrap: pretty;
+}
+
+.prose h1::after {
+  content: "";
+  display: block;
+  width: 2.4rem;
+  height: 2px;
+  margin: 0.85rem 0 0.85rem;
+  background: var(--cinnabar);
+}
+
+.dek {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 1.02rem;
+  line-height: 1.75;
+  text-wrap: pretty;
+}
+
+.prose p {
+  margin: 0 0 1.12em;
+  text-wrap: pretty;
+}
+
+.prose h2 {
+  margin: 2.45em 0 0.75em;
+  color: var(--ink);
+  font-size: 1.16rem;
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: 0.02em;
+  text-wrap: pretty;
+}
+
+.prose h2::before {
+  content: "";
+  display: inline-block;
+  width: 0.62rem;
+  height: 2px;
+  margin-right: 0.5rem;
+  background: var(--cinnabar);
+  vertical-align: 0.22em;
+}
+
+.prose h3 {
+  margin: 1.8em 0 0.55em;
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.prose a {
+  color: var(--pine);
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: color-mix(in srgb, var(--pine) 42%, transparent);
+  text-underline-offset: 0.18em;
+  overflow-wrap: anywhere;
+}
+
+.prose a:hover,
+.prose a:focus-visible {
+  text-decoration-color: var(--pine);
+}
+
+.prose strong { font-weight: 650; }
+
+.prose em { font-style: italic; }
+
+.prose code {
+  padding: 0.05em 0.32em;
+  border-radius: 2px;
+  background: var(--code-bg);
+  font-family: var(--mono);
+  font-size: 0.86em;
+}
+
+.prose pre {
+  overflow-x: auto;
+  margin: 1.3em 0;
+  padding: 0.85em 1em;
+  background: var(--code-bg);
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+
+.prose pre code {
+  padding: 0;
+  background: none;
+  font-size: inherit;
+}
+
+.prose blockquote {
+  margin: 1.5em 0;
+  padding: 0.05em 0 0.05em 1em;
+  border-left: 2px solid var(--cinnabar);
+  color: var(--ink-soft);
+}
+
+.prose blockquote p:last-child { margin-bottom: 0; }
+
+.prose hr {
+  margin: 2em 0;
+  border: 0;
+  border-top: 1px solid var(--rule);
+}
+
+.prose ul,
+.prose ol {
+  margin: 0.8em 0 1.2em;
+  padding-left: 1.35em;
+}
+
+.prose li { margin: 0.3em 0; }
+
+.prose li::marker { color: var(--cinnabar); }
+
+.prose img,
+.prose svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.prose p:has(> img),
+.prose p:has(> svg) {
+  margin: 1.55em 0 1.7em;
+}
+
+.prose img:not([src$=".svg"]) {
+  border: 1px solid var(--rule);
+}
+
+.plate {
+  margin: 1.65em 0 1.85em;
+}
+
+.plate img,
+.plate svg {
+  margin: 0;
+}
+
+.plate figcaption {
+  margin-top: 0.5em;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  line-height: 1.55;
+}
+
+/* 文末检验：标题、一句说明、然后编号题。不是卡片。 */
+.prose h2 + p + ol {
+  list-style: none;
+  counter-reset: quiz;
+  margin: 0.85em 0 1.8em;
+  padding: 0;
+}
+
+.prose h2 + p + ol > li {
+  counter-increment: quiz;
+  position: relative;
+  margin: 0;
+  padding: 0.85em 0 0.9em 2.55em;
+  border-top: 1px solid var(--rule);
+  line-height: 1.75;
+}
+
+.prose h2 + p + ol > li:last-child {
+  border-bottom: 1px solid var(--rule);
+}
+
+.prose h2 + p + ol > li::marker { content: none; }
+
+.prose h2 + p + ol > li::before {
+  content: counter(quiz, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 0.95em;
+  color: var(--cinnabar);
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  font-weight: 550;
+  letter-spacing: 0.04em;
+  line-height: 1.75;
+}
+
+/* 文末来源：紧跟标题的列表，当书目排，不当导航卡片。 */
+.prose h2 + ul {
+  list-style: none;
+  margin: 0.35em 0 0;
+  padding: 0;
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+.prose h2 + ul > li {
+  margin: 0;
+  padding: 0.72em 0;
+  border-top: 1px solid var(--rule);
+}
+
+.prose h2 + ul > li:last-child {
+  border-bottom: 1px solid var(--rule);
+}
+
+.prose h2 + ul > li::marker { content: none; }
+
+@media (max-width: 640px) {
+  body { font-size: 1.0625rem; }
+
+  .column { width: min(var(--measure), calc(100% - 2rem)); }
+
+  .prose h1 { font-size: 1.42rem; }
+
+  .prose h2 { font-size: 1.08rem; }
+
+  .index-title { font-size: 1.08rem; }
+
+  .index a { padding: 1.05rem 0 1.1rem; }
+
+  .prose h2 + p + ol > li {
+    padding-left: 2.15em;
+  }
+}
+
+@media print {
+  body {
+    background: #fff;
+    color: #000;
+    font-size: 11.5pt;
+    line-height: 1.7;
+  }
+
+  .skip,
+  .site-header,
+  .site-footer { display: none; }
+
+  .column { width: auto; }
+
+  .prose a {
+    color: #000;
+    text-decoration: none;
+  }
+
+  .prose a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-family: var(--sans);
+    font-size: 0.78em;
+  }
+
+  .prose img { border-color: #ccc; }
+}

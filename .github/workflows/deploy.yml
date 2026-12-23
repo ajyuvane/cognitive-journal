@@ -18,6 +18,9 @@ jobs:
         uses: actions/checkout@v7
       - name: Install, build, and upload your site
         uses: withastro/action@v6
+        env:
+          ASTRO_BASE: /cognitive-journal
+          ASTRO_SITE: https://ajyuvane.github.io
         with:
           node-version: 22.24.0
 
