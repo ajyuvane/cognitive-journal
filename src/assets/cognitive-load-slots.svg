@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" role="img" aria-labelledby="title desc">
+  <title id="title">四个座位，一次只坐得下四个</title>
+  <desc id="desc">示意图：左边的工作记忆托盘有四个座位，各放一个方块；右边的托盘被十几个方块塞到溢出；底部是长期记忆把九个小方块压成一个组块。</desc>
+  <rect width="760" height="430" fill="#f6f1e7"/>
+  <text x="40" y="42" fill="#2c2416" font-family="serif" font-size="22">四个座位，一次只坐得下四个</text>
+  <text x="40" y="68" fill="#6d6256" font-family="sans-serif" font-size="13">工作记忆容量示意 · Miller, 1956（7±2）→ Cowan, 2001（约 4±1 组块）</text>
+
+  <rect x="60" y="100" width="280" height="200" rx="12" fill="#efe7d8" stroke="#2c2416" stroke-width="1.5"/>
+  <rect x="82" y="122" width="112" height="72" rx="10" fill="#f6f1e7" stroke="#6d6256" stroke-width="1"/>
+  <rect x="206" y="122" width="112" height="72" rx="10" fill="#f6f1e7" stroke="#6d6256" stroke-width="1"/>
+  <rect x="82" y="206" width="112" height="72" rx="10" fill="#f6f1e7" stroke="#6d6256" stroke-width="1"/>
+  <rect x="206" y="206" width="112" height="72" rx="10" fill="#f6f1e7" stroke="#6d6256" stroke-width="1"/>
+  <rect x="120" y="140" width="36" height="36" rx="7" fill="#b4532a"/>
+  <rect x="244" y="140" width="36" height="36" rx="7" fill="#1f6f6a"/>
+  <rect x="120" y="224" width="36" height="36" rx="7" fill="#e8a54b"/>
+  <rect x="244" y="224" width="36" height="36" rx="7" fill="#8aa870"/>
+  <text x="200" y="330" fill="#2c2416" font-family="sans-serif" font-size="14" text-anchor="middle">工作记忆：四个座位</text>
+  <text x="200" y="350" fill="#6d6256" font-family="sans-serif" font-size="12" text-anchor="middle">同时握得住的，就这么几件</text>
+
+  <rect x="420" y="100" width="280" height="200" rx="12" fill="#efe7d8" stroke="#2c2416" stroke-width="1.5"/>
+  <rect x="440" y="150" width="18" height="18" rx="4" fill="#93887a" transform="rotate(-8 449 159)"/>
+  <rect x="466" y="146" width="18" height="18" rx="4" fill="#bcae9e" transform="rotate(6 475 155)"/>
+  <rect x="492" y="152" width="18" height="18" rx="4" fill="#a89d8e"/>
+  <rect x="518" y="144" width="18" height="18" rx="4" fill="#93887a" transform="rotate(-5 527 153)"/>
+  <rect x="544" y="150" width="18" height="18" rx="4" fill="#bcae9e" transform="rotate(10 553 159)"/>
+  <rect x="452" y="184" width="18" height="18" rx="4" fill="#bcae9e" transform="rotate(12 461 193)"/>
+  <rect x="480" y="188" width="18" height="18" rx="4" fill="#93887a"/>
+  <rect x="508" y="182" width="18" height="18" rx="4" fill="#a89d8e" transform="rotate(-10 517 191)"/>
+  <rect x="536" y="188" width="18" height="18" rx="4" fill="#93887a" transform="rotate(4 545 197)"/>
+  <rect x="462" y="220" width="18" height="18" rx="4" fill="#a89d8e"/>
+  <rect x="492" y="226" width="18" height="18" rx="4" fill="#bcae9e" transform="rotate(-6 501 235)"/>
+  <rect x="520" y="220" width="18" height="18" rx="4" fill="#93887a" transform="rotate(8 529 229)"/>
+  <rect x="470" y="256" width="18" height="18" rx="4" fill="#bcae9e" transform="rotate(-14 479 265)"/>
+  <rect x="500" y="260" width="18" height="18" rx="4" fill="#a89d8e"/>
+  <rect x="620" y="66" width="18" height="18" rx="4" fill="#93887a" transform="rotate(18 629 75)"/>
+  <rect x="648" y="56" width="18" height="18" rx="4" fill="#bcae9e" transform="rotate(-12 657 65)"/>
+  <rect x="672" y="70" width="18" height="18" rx="4" fill="#a89d8e" transform="rotate(30 681 79)"/>
+  <rect x="700" y="130" width="18" height="18" rx="4" fill="#93887a" transform="rotate(40 709 139)"/>
+  <rect x="706" y="190" width="18" height="18" rx="4" fill="#bcae9e" transform="rotate(55 715 199)"/>
+  <text x="560" y="330" fill="#2c2416" font-family="sans-serif" font-size="14" text-anchor="middle">一次递来十几个</text>
+  <text x="560" y="350" fill="#6d6256" font-family="sans-serif" font-size="12" text-anchor="middle">算力全花在「先拿住」上</text>
+
+  <rect x="80" y="372" width="14" height="14" rx="3" fill="#a89d8e"/>
+  <rect x="96" y="372" width="14" height="14" rx="3" fill="#93887a"/>
+  <rect x="112" y="372" width="14" height="14" rx="3" fill="#bcae9e"/>
+  <rect x="80" y="388" width="14" height="14" rx="3" fill="#bcae9e"/>
+  <rect x="96" y="388" width="14" height="14" rx="3" fill="#a89d8e"/>
+  <rect x="112" y="388" width="14" height="14" rx="3" fill="#93887a"/>
+  <rect x="80" y="404" width="14" height="14" rx="3" fill="#93887a"/>
+  <rect x="96" y="404" width="14" height="14" rx="3" fill="#bcae9e"/>
+  <rect x="112" y="404" width="14" height="14" rx="3" fill="#a89d8e"/>
+  <line x1="140" y1="396" x2="200" y2="396" stroke="#2c2416" stroke-width="1.5"/>
+  <polygon points="200,391 210,396 200,401" fill="#2c2416"/>
+  <rect x="222" y="379" width="34" height="34" rx="7" fill="#1f6f6a" stroke="#2c2416" stroke-width="1"/>
+  <text x="270" y="400" fill="#2c2416" font-family="sans-serif" font-size="14">长期记忆把九件压成一个组块，一次只占一个座位</text>
+</svg>
