@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" role="img" aria-labelledby="title desc">
+  <title id="title">砍一半：每次提问，候选减半</title>
+  <desc id="desc">示意图：左边一串圣诞灯，左半亮、右半黑，虚线标出在中点灯座测一次的位置；右边是候选数逐次砍半的阶梯，从五十一路砍到一，最多六次定位。</desc>
+  <rect width="760" height="430" fill="#f6f1e7"/>
+  <text x="40" y="42" fill="#2c2416" font-family="serif" font-size="22">砍一半：每次提问，候选减半</text>
+  <text x="40" y="68" fill="#6d6256" font-family="sans-serif" font-size="13">串灯黑了一半 · 50 个候选逐次砍半 · log₂50 ≈ 5.6，最多六次定位</text>
+
+  <rect x="50" y="95" width="340" height="210" rx="12" fill="#efe7d8" stroke="#2c2416" stroke-width="1.5"/>
+  <line x1="70" y1="160" x2="370" y2="160" stroke="#2c2416" stroke-width="2"/>
+  <line x1="217" y1="130" x2="217" y2="240" stroke="#b4532a" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <g>
+    <circle cx="74" cy="192" r="17" fill="#e8a54b" opacity="0.35"/>
+    <rect x="70" y="162" width="8" height="10" rx="2" fill="#2c2416"/>
+    <circle cx="74" cy="192" r="11" fill="#e8a54b"/>
+    <circle cx="100" cy="192" r="17" fill="#e8a54b" opacity="0.35"/>
+    <rect x="96" y="162" width="8" height="10" rx="2" fill="#2c2416"/>
+    <circle cx="100" cy="192" r="11" fill="#e8a54b"/>
+    <circle cx="126" cy="192" r="17" fill="#e8a54b" opacity="0.35"/>
+    <rect x="122" y="162" width="8" height="10" rx="2" fill="#2c2416"/>
+    <circle cx="126" cy="192" r="11" fill="#e8a54b"/>
+    <circle cx="152" cy="192" r="17" fill="#e8a54b" opacity="0.35"/>
+    <rect x="148" y="162" width="8" height="10" rx="2" fill="#2c2416"/>
+    <circle cx="152" cy="192" r="11" fill="#e8a54b"/>
+    <circle cx="178" cy="192" r="17" fill="#e8a54b" opacity="0.35"/>
+    <rect x="174" y="162" width="8" height="10" rx="2" fill="#2c2416"/>
+    <circle cx="178" cy="192" r="11" fill="#e8a54b"/>
+    <circle cx="204" cy="192" r="17" fill="#e8a54b" opacity="0.35"/>
+    <rect x="200" y="162" width="8" height="10" rx="2" fill="#2c2416"/>
+    <circle cx="204" cy="192" r="11" fill="#e8a54b"/>
+    <rect x="228" y="162" width="8" height="10" rx="2" fill="#2c2416"/>
+    <circle cx="232" cy="192" r="11" fill="#93887a"/>
+    <rect x="254" y="162" width="8" height="10" rx="2" fill="#2c2416"/>
+    <circle cx="258" cy="192" r="11" fill="#93887a"/>
+    <rect x="280" y="162" width="8" height="10" rx="2" fill="#2c2416"/>
+    <circle cx="284" cy="192" r="11" fill="#93887a"/>
+    <rect x="306" y="162" width="8" height="10" rx="2" fill="#2c2416"/>
+    <circle cx="310" cy="192" r="11" fill="#93887a"/>
+    <rect x="332" y="162" width="8" height="10" rx="2" fill="#2c2416"/>
+    <circle cx="336" cy="192" r="11" fill="#93887a"/>
+    <rect x="358" y="162" width="8" height="10" rx="2" fill="#2c2416"/>
+    <circle cx="362" cy="192" r="11" fill="#93887a"/>
+  </g>
+  <rect x="150" y="240" width="46" height="26" rx="6" fill="#1f6f6a"/>
+  <circle cx="163" cy="253" r="6" fill="#f6f1e7"/>
+  <line x1="173" y1="253" x2="190" y2="253" stroke="#f6f1e7" stroke-width="2"/>
+  <text x="217" y="120" fill="#b4532a" font-family="sans-serif" font-size="12" text-anchor="middle">在中点测一次</text>
+  <text x="220" y="290" fill="#2c2416" font-family="sans-serif" font-size="14" text-anchor="middle">黑的一半藏着一个坏点</text>
+  <text x="220" y="312" fill="#6d6256" font-family="sans-serif" font-size="12" text-anchor="middle">别从第一个灯泡拧起，先问能分出两半的问题</text>
+
+  <rect x="420" y="95" width="290" height="210" rx="12" fill="#efe7d8" stroke="#2c2416" stroke-width="1.5"/>
+  <text x="445" y="128" fill="#6d6256" font-family="sans-serif" font-size="12" text-anchor="end">50</text>
+  <rect x="455" y="116" width="200" height="16" rx="3" fill="#1f6f6a"/>
+  <text x="445" y="156" fill="#6d6256" font-family="sans-serif" font-size="12" text-anchor="end">25</text>
+  <rect x="455" y="144" width="100" height="16" rx="3" fill="#1f6f6a"/>
+  <text x="445" y="184" fill="#6d6256" font-family="sans-serif" font-size="12" text-anchor="end">13</text>
+  <rect x="455" y="172" width="52" height="16" rx="3" fill="#1f6f6a"/>
+  <text x="445" y="212" fill="#6d6256" font-family="sans-serif" font-size="12" text-anchor="end">7</text>
+  <rect x="455" y="200" width="28" height="16" rx="3" fill="#1f6f6a"/>
+  <text x="445" y="240" fill="#6d6256" font-family="sans-serif" font-size="12" text-anchor="end">4</text>
+  <rect x="455" y="228" width="16" height="16" rx="3" fill="#1f6f6a"/>
+  <text x="445" y="268" fill="#6d6256" font-family="sans-serif" font-size="12" text-anchor="end">2</text>
+  <rect x="455" y="256" width="8" height="16" rx="3" fill="#1f6f6a"/>
+  <text x="445" y="296" fill="#6d6256" font-family="sans-serif" font-size="12" text-anchor="end">1</text>
+  <rect x="455" y="284" width="6" height="16" rx="3" fill="#b4532a"/>
+  <text x="470" y="296" fill="#b4532a" font-family="sans-serif" font-size="12">← 最多六次</text>
+  <text x="565" y="330" fill="#2c2416" font-family="sans-serif" font-size="14" text-anchor="middle">每次提问砍一半</text>
+  <text x="565" y="352" fill="#6d6256" font-family="sans-serif" font-size="12" text-anchor="middle">问在分不出两半的地方，等于零比特</text>
+</svg>
