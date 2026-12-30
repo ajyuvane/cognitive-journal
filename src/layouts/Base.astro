@@ -1,6 +1,8 @@
 ---
-import "lxgw-wenkai-webfont/lxgwwenkai-regular.css";
-import "lxgw-wenkai-webfont/lxgwwenkai-bold.css";
+import wenkaiCSS from "../styles/wenkai.css?url";
+// Shared subtitle and opening text: 认、展、记 (117), 知、文、在 (118).
+import regular117 from "lxgw-wenkai-webfont/files/lxgwwenkai-regular-subset-117.woff2?url";
+import regular118 from "lxgw-wenkai-webfont/files/lxgwwenkai-regular-subset-118.woff2?url";
 import "../styles/global.css";
 import { siteBase, siteName, subtitle } from "../lib/site";
 
@@ -16,6 +18,10 @@ const pageTitle = home ? `${siteName} · ${subtitle}` : `${title} · ${siteName}
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {[regular117, regular118].map(href => (
+      <link rel="preload" href={href} as="font" type="font/woff2" crossorigin="anonymous" />
+    ))}
+    <link rel="stylesheet" href={wenkaiCSS} media="print" onload="this.media='all'" />
     <title>{pageTitle}</title>
     <meta property="og:site_name" content={siteName} />
     <meta property="og:type" content={home ? "website" : "article"} />
