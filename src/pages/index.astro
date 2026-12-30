@@ -26,7 +26,6 @@ function minutes(post: Post) {
 ---
 <Base title="认知笔记" description="AJ 的认知拓展笔记" home>
   <header>
-    <img src={siteBase() + "favicon.svg"} width="44" height="44" alt="" />
     <h1>认知笔记</h1>
   </header>
   <section class="about">
@@ -48,7 +47,6 @@ function minutes(post: Post) {
           return (
             <li>
               <a class="row" href={href(post)}>
-                <span class="icon" aria-hidden="true">{post.data.emoji ?? "📄"}</span>
                 <strong>{post.data.title}</strong>
                 <span class="meta">
                   <time datetime={date}>{date.slice(5).replace("-", "/")}</time>
@@ -62,7 +60,7 @@ function minutes(post: Post) {
       </ol>
     </details>
   ))}
-  <footer><a href="https://github.com/ajyuvane/cognitive-journal">GitHub 仓库 ↗</a></footer>
+  <footer><a href="https://github.com/ajyuvane/cognitive-journal">GitHub 仓库</a></footer>
 </Base>
 
 <style>
@@ -70,8 +68,7 @@ function minutes(post: Post) {
     max-width: 52rem;
     padding-block: clamp(3rem, 9vh, 6rem) 4rem;
   }
-  header, .trail, .meta { display: flex; align-items: center; }
-  header { gap: 1rem; }
+  .trail, .meta { display: flex; align-items: center; }
   h1 {
     font-family: "Songti SC", "Noto Serif CJK SC", SimSun, serif;
     font-size: clamp(2.25rem, 6vw, 3rem);
@@ -79,14 +76,8 @@ function minutes(post: Post) {
   .about { margin: 2rem 0 2.5rem; }
   h2, summary { font-size: .94rem; font-weight: 600; }
   p { margin: .45rem 0; font-size: 1rem; }
-  .trail { flex-wrap: wrap; gap: .4rem .55rem; font-size: .875rem; color: var(--secondary); }
+  .trail { flex-wrap: wrap; gap: .4rem 1rem; font-size: .875rem; color: var(--secondary); }
   .trail a { white-space: nowrap; }
-  .trail a + a::before {
-    content: "→";
-    display: inline-block;
-    margin-right: .55rem;
-    color: var(--muted);
-  }
   .trail a:last-child { color: var(--ink); font-weight: 600; }
   details + details { margin-top: 2rem; }
   summary { cursor: pointer; padding-bottom: .5rem; }
@@ -97,23 +88,21 @@ function minutes(post: Post) {
   li, footer { border-top: 1px solid #e9e9e7; }
   .row {
     display: grid;
-    grid-template-columns: auto 1fr auto;
+    grid-template-columns: 1fr auto;
     gap: .3rem .8rem;
     padding: 1rem .75rem;
     line-height: 1.6;
     text-decoration: none;
   }
-  .icon { grid-row: 1 / 3; font-size: 1.25rem; }
   strong { font-size: 1.0625rem; font-weight: 550; }
   .meta { gap: 1rem; font-variant-numeric: tabular-nums; color: var(--secondary); }
-  .description { grid-column: 2 / -1; color: var(--secondary); font-size: .9rem; }
+  .description { grid-column: 1 / -1; color: var(--secondary); font-size: .9rem; }
   .latest li { border: 1px solid #ebe7de; border-radius: .5rem; background: #faf9f6; }
   .latest .row { border-radius: inherit; padding-block: 1.25rem; }
   .row:hover, .row:focus-visible { background: #f3f3f2; }
   footer { padding-top: 1.25rem; margin-top: 2rem; }
   @media (max-width: 46rem) {
-    .row { grid-template-columns: auto 1fr; padding-inline: .4rem; gap: .4rem .6rem; }
-    .meta { grid-column: 2; grid-row: 3; }
+    .row { grid-template-columns: 1fr; padding-inline: .4rem; gap: .4rem .6rem; }
     .latest .row { padding-inline: .75rem; }
   }
 </style>
