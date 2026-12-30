@@ -7,6 +7,8 @@ const blog = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
+    emoji: z.string().optional(),
+    topic: z.string().optional(),
     pubDate: z.coerce.date(),
   }),
 });
