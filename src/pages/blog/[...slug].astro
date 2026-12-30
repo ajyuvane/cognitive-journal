@@ -12,9 +12,15 @@ export async function getStaticPaths() {
 }
 
 const { post } = Astro.props;
+// Use the first Markdown illustration, with a raster copy for SVGs.
+const covers = import.meta.glob<string>("../../assets/{*.jpg,share/*.png}", {
+  eager: true, query: "?url", import: "default",
+});
+const firstImage = post.body?.match(/!\[[^\]]*\]\(\.\.\/\.\.\/assets\/([^/)]+)\)/)?.[1];
+const cover = firstImage?.replace(/^(.+)\.svg$/, "share/$1.png");
 const { Content } = await render(post);
 ---
-<Base title={`${post.data.title} · 认知笔记`} description={post.data.description}>
+<Base title={post.data.title} image={covers[`../../assets/${cover}`]} description={post.data.description}>
   <article class="prose">
     <header class="entry">
       <h1>{post.data.title}</h1>

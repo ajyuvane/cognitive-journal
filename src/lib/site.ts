@@ -15,3 +15,6 @@ export function formatDate(date: Date) {
 export function isoDate(date: Date) {
   return date.toISOString().slice(0, 10);
 }
+
+export const siteName = "Cognote";
+export const subtitle = "认知拓展笔记";

@@ -191,8 +191,18 @@ main > h1 { font-size: clamp(2.5rem, 6vw, 3.5rem); }
   border-left: 2px solid #ccc;
 }
 
+.article-footer {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e9e9e7;
+  color: var(--secondary);
+  font-size: .875rem;
+}
+
 @media (max-width: 32rem) {
-  .entry h1 { font-size: clamp(1.75rem, 7.8vw, 2rem); }
+  nav, nav + main { --gutter: 1rem; }
+  .entry h1 { font-size: clamp(1.5rem, 6.8vw, 1.875rem); }
+  .prose :is(h1, h2, h3, p) { text-wrap: wrap; }
   .plate img {
     width: calc(100% + 2 * var(--gutter));
     margin-inline: calc(-1 * var(--gutter));

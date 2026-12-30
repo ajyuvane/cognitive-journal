@@ -1,16 +1,27 @@
 ---
 import "../styles/global.css";
-import { siteBase } from "../lib/site";
+import { siteBase, siteName, subtitle } from "../lib/site";
 
-const { title, description, home = false } = Astro.props;
+import defaultCover from "../assets/share/default.png";
+
+const { title = siteName, description = subtitle, home = false, image = defaultCover.src } = Astro.props;
 const base = siteBase();
+const origin = "https://blog.ajyu.cc";
+const pageTitle = home ? `${siteName} · ${subtitle}` : `${title} · ${siteName}`;
 ---
 <!doctype html>
 <html lang="zh-CN">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title}</title>
+    <title>{pageTitle}</title>
+    <meta property="og:site_name" content={siteName} />
+    <meta property="og:type" content={home ? "website" : "article"} />
+    <meta property="og:title" content={home ? pageTitle : title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={new URL(Astro.url.pathname, origin).href} />
+    <meta property="og:image" content={new URL(image, origin).href} />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="description" content={description} />
     <meta name="theme-color" content="#ffffff" />
     <link rel="icon" href={`${base}favicon.svg`} />
@@ -19,11 +30,12 @@ const base = siteBase();
     <a class="skip" href="#content">跳到正文</a>
     {!home && (
       <nav aria-label="站点导航">
-        <a href={base} rel="home"><span aria-hidden="true">←</span> 认知笔记</a>
+        <a href={base} rel="home"><span aria-hidden="true">←</span> {siteName} · {subtitle}</a>
       </nav>
     )}
     <main id="content" tabindex="-1">
       <slot />
+      {!home && <footer class="article-footer"><a href={base}>{siteName} · {subtitle}</a></footer>}
     </main>
   </body>
 </html>
